@@ -1,0 +1,33 @@
+﻿payment_id,invoice_id,payment_date,payment_amount,payment_status,payment_method
+1,1,2026-01-08,500.00,Successful,UPI
+2,2,2026-02-08,750.00,Successful,Card
+3,3,2026-03-08,500.00,Successful,UPI
+4,4,2026-01-13,1000.00,Successful,Card
+5,5,2026-02-17,500.00,Successful,Bank Transfer
+6,6,2026-01-21,20000.00,Successful,Card
+7,7,2026-02-21,20500.00,Successful,UPI
+8,8,2026-02-05,500.00,Successful,Card
+9,9,2026-03-05,500.00,Successful,UPI
+10,10,2026-02-15,15000.00,Successful,Card
+11,11,2026-03-15,15250.00,Successful,UPI
+12,12,2026-02-23,1000.00,Successful,Card
+13,13,2026-03-25,0.00,Failed,Card
+14,14,2026-03-04,2000.00,Successful,Card
+15,15,2026-03-18,5000.00,Successful,UPI
+16,17,2026-04-13,2500.00,Successful,Card
+17,18,2026-05-13,2000.00,Successful,UPI
+18,19,2026-04-25,500.00,Successful,Card
+19,20,2026-05-08,10000.00,Successful,UPI
+20,21,2026-05-24,750.00,Successful,Bank Transfer
+21,22,2026-06-04,500.00,Successful,UPI
+22,23,2026-06-15,20000.00,Successful,Card
+23,24,2026-07-08,0.00,Failed,Card
+24,25,2026-07-21,1000.00,Successful,Card
+25,26,2026-08-05,750.00,Successful,UPI
+26,27,2026-08-18,15000.00,Successful,Card
+27,28,2026-09-04,1000.00,Successful,UPI
+28,29,2026-03-04,1000.00,Successful,Card
+29,30,2026-05-13,500.00,Successful,UPI
+30,31,2026-06-04,2000.00,Successful,Card
+31,32,2026-07-13,10000.00,Successful,UPI
+32,33,2026-09-04,500.00,Successful,Card

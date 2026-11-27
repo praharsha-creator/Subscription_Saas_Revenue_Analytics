@@ -1,0 +1,1 @@
+Small fictional training dataset. Import order: plans, customers, subscriptions, subscription_events, invoices, payments. Blank optional cells represent NULL. Dates YYYY-MM-DD. Two subscriptions intentionally have NULL plan_id. Reporting date: 2026-10-31.
