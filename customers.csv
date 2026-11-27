@@ -1,0 +1,21 @@
+﻿customer_id,customer_name,email,signup_date,country,customer_segment
+1,Rahul Sharma,customer01@example.com,2026-01-13,India,Individual
+2,Priya Reddy,customer02@example.com,2026-01-25,India,Small Business
+3,Arjun Patel,customer03@example.com,2026-02-06,USA,Mid-Market
+4,Sneha Rao,customer04@example.com,2026-02-18,India,Individual
+5,Vikram Kumar,customer05@example.com,2026-03-02,UK,Enterprise
+6,Meera Nair,customer06@example.com,2026-03-14,India,Small Business
+7,Kiran Das,customer07@example.com,2026-03-26,Australia,Mid-Market
+8,Ananya Iyer,customer08@example.com,2026-04-07,India,Individual
+9,Rohan Gupta,customer09@example.com,2026-04-19,Canada,Small Business
+10,Divya Singh,customer10@example.com,2026-05-01,India,Enterprise
+11,Akhil Reddy,customer11@example.com,2026-05-13,India,Individual
+12,Neha Patel,customer12@example.com,2026-05-25,USA,Mid-Market
+13,Sanjay Rao,customer13@example.com,2026-06-06,India,Small Business
+14,Pooja Sharma,customer14@example.com,2026-06-18,Singapore,Individual
+15,Aditya Kumar,customer15@example.com,2026-06-30,India,Enterprise
+16,Kavya Nair,customer16@example.com,2026-07-12,UK,Small Business
+17,Manish Das,customer17@example.com,2026-07-24,India,Mid-Market
+18,Ishita Gupta,customer18@example.com,2026-08-05,Australia,Individual
+19,Sana Iyer,customer19@example.com,2026-08-17,India,Small Business
+20,Aarav Singh,customer20@example.com,2026-08-29,USA,Enterprise
